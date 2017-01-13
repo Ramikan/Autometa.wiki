@@ -1,0 +1,13 @@
+### # **INTRODUCTION:**
+
+Welcome to the Autometa wiki!
+
+This tools is a simple bash script which is used for automating the Metasploit modules which can be used during the penetration testing or during any exam like OSCP or CREST.
+
+
+### # **REQUIREMENT:**
+
+Default kALI 2016.2 Or any OS which supports bash and have metasploit installed.
+
+
+
